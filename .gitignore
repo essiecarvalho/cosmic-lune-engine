@@ -1,0 +1,20 @@
+# generated audio files
+*.wav
+*.mp3
+*.flac
+output/
+
+# test MIDI files
+*.mid
+
+# python environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# system & Editor files
+.DS_Store
+.vscode/
